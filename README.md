@@ -66,7 +66,7 @@
   </picture>
 </div>
 
-## Publications & Open-Source
+## Publications
 
 <div align="center">
   <a href="https://doi.org/10.1007/978-981-97-3210-4_33">
@@ -74,30 +74,6 @@
       <source media="(prefers-color-scheme: dark)" srcset="./assets/card-pub-icait-en-dark.png" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/card-pub-icait-en-light.png" />
       <img alt="ICAIT 2023 Springer First-Author Publication" src="./assets/card-pub-icait-en-light.png" width="100%" />
-    </picture>
-  </a>
-  <br/>
-  <a href="https://github.com/bananasananab/Qwen35-Typographic-Provenance">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-repo-prov-en-dark.png" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-repo-prov-en-light.png" />
-      <img alt="Qwen35-Typographic-Provenance" src="./assets/card-repo-prov-en-light.png" width="100%" />
-    </picture>
-  </a>
-  <br/>
-  <a href="https://github.com/bananasananab/Qwen-Image-LoRA-for-AutoDL">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-repo-autodl-en-dark.png" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-repo-autodl-en-light.png" />
-      <img alt="Qwen-Image-LoRA-for-AutoDL" src="./assets/card-repo-autodl-en-light.png" width="100%" />
-    </picture>
-  </a>
-  <br/>
-  <a href="https://github.com/bananasananab/MULTIMODAL-AI-VOICE-ASSISTANT-BASED-ON-ESP32">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-repo-esp32-en-dark.png" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-repo-esp32-en-light.png" />
-      <img alt="MULTIMODAL-AI-VOICE-ASSISTANT-BASED-ON-ESP32" src="./assets/card-repo-esp32-en-light.png" width="100%" />
     </picture>
   </a>
 </div>
