@@ -1,18 +1,7 @@
 <div align="center">
 
-<!-- 深浅色自适应动态雨珠 + 伊丽莎白顶部横幅 -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-zh-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-zh-light.svg" />
-  <img alt="纪宸镐 — 人工智能及大数据计算硕士" src="./assets/hero-zh-light.svg" width="100%" />
-</picture>
-
-<br/>
-
-<!-- 顶部手写胶囊栏 -->
-<p align="center">
-  <a href="./README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-lang-to-en-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-lang-to-en-light.png" /><img alt="Switch to English" src="./assets/pill-lang-to-en-light.png" height="38" /></picture></a>&#160;&#160;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-email-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-email-light.png" /><img alt="香港理工大学学术邮箱" src="./assets/pill-email-light.png" height="38" /></picture>&#160;&#160;<a href="https://doi.org/10.1007/978-981-97-3210-4_33"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-doi-zh-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-doi-zh-light.png" /><img alt="ICAIT 2023 论文 DOI" src="./assets/pill-doi-zh-light.png" height="38" /></picture></a>
-</p>
+<!-- 苹果风格深浅自适应动态横幅（浅色：万事屋 + 2D 太阳 + 雨水；深色：伊丽莎白 + 2D 雨云 + 雨水），框内三项支持无缝点击 -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-zh-dark-s0.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-zh-light-s0.svg" /><img alt="纪宸镐" src="./assets/hero-zh-light-s0.svg" width="27%" /></picture><a href="./README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-zh-dark-s1.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-zh-light-s1.svg" /><img alt="Switch to English" src="./assets/hero-zh-light-s1.svg" width="15%" /></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-zh-dark-s2.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-zh-light-s2.svg" /><img alt="香港理工大学学术邮箱" src="./assets/hero-zh-light-s2.svg" width="30%" /></picture><a href="https://doi.org/10.1007/978-981-97-3210-4_33"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-zh-dark-s3.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-zh-light-s3.svg" /><img alt="ICAIT 2023 论文 DOI" src="./assets/hero-zh-light-s3.svg" width="28%" /></picture></a>
 
 </div>
 
@@ -28,42 +17,22 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/card-edu-hdu-zh-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/card-edu-hdu-zh-light.png" />
-    <img alt="杭州电子科技大学 — 信息对抗技术本科" src="./assets/card-edu-hdu-zh-light.png" width="100%" />
+    <img alt="杭州电子科技大学 — 信息对抗技术工学学士" src="./assets/card-edu-hdu-zh-light.png" width="100%" />
   </picture>
 </div>
 
 ## 技能与资质
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-skill-lang-zh-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-skill-lang-zh-light.png" />
-    <img alt="编程与数据" src="./assets/card-skill-lang-zh-light.png" width="100%" />
-  </picture>
-  <br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-skill-ai-zh-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-skill-ai-zh-light.png" />
-    <img alt="算法与模型" src="./assets/card-skill-ai-zh-light.png" width="100%" />
-  </picture>
-  <br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-skill-dev-zh-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-skill-dev-zh-light.png" />
-    <img alt="开发与硬件" src="./assets/card-skill-dev-zh-light.png" width="100%" />
-  </picture>
-  <br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-skill-tools-zh-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-skill-tools-zh-light.png" />
-    <img alt="工具与环境" src="./assets/card-skill-tools-zh-light.png" width="100%" />
-  </picture>
-  <br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-skill-cert-zh-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-skill-cert-zh-light.png" />
-    <img alt="证书与语言" src="./assets/card-skill-cert-zh-light.png" width="100%" />
-  </picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-lang-zh-0-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-lang-zh-0-light.png" /><img alt="编程与数据" src="./assets/sk-lang-zh-0-light.png" width="22%" /></picture><a href="https://github.com/python"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-lang-zh-1-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-lang-zh-1-light.png" /><img alt="Python" src="./assets/sk-lang-zh-1-light.png" width="9%" /></picture></a><a href="https://en.cppreference.com/w/c"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-lang-zh-2-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-lang-zh-2-light.png" /><img alt="C" src="./assets/sk-lang-zh-2-light.png" width="5%" /></picture></a><a href="https://github.com/cplusplus"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-lang-zh-3-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-lang-zh-3-light.png" /><img alt="C++" src="./assets/sk-lang-zh-3-light.png" width="8%" /></picture></a><a href="https://github.com/mathworks"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-lang-zh-4-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-lang-zh-4-light.png" /><img alt="MATLAB" src="./assets/sk-lang-zh-4-light.png" width="10%" /></picture></a><a href="https://github.com/mysql"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-lang-zh-5-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-lang-zh-5-light.png" /><img alt="MySQL" src="./assets/sk-lang-zh-5-light.png" width="10%" /></picture></a><a href="https://github.com/postgres"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-lang-zh-6-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-lang-zh-6-light.png" /><img alt="PostgreSQL" src="./assets/sk-lang-zh-6-light.png" width="12%" /></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-lang-zh-7-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-lang-zh-7-light.png" /><img alt="" src="./assets/sk-lang-zh-7-light.png" width="24%" /></picture>
+<br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-ai-zh-0-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-ai-zh-0-light.png" /><img alt="算法与模型" src="./assets/sk-ai-zh-0-light.png" width="22%" /></picture><a href="https://github.com/openai"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-ai-zh-1-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-ai-zh-1-light.png" /><img alt="ChatGPT" src="./assets/sk-ai-zh-1-light.png" width="8%" /></picture></a><a href="https://github.com/google-gemini"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-ai-zh-2-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-ai-zh-2-light.png" /><img alt="Gemini" src="./assets/sk-ai-zh-2-light.png" width="8%" /></picture></a><a href="https://github.com/anthropics"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-ai-zh-3-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-ai-zh-3-light.png" /><img alt="Claude" src="./assets/sk-ai-zh-3-light.png" width="7%" /></picture></a><a href="https://github.com/deepseek-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-ai-zh-4-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-ai-zh-4-light.png" /><img alt="DeepSeek" src="./assets/sk-ai-zh-4-light.png" width="10%" /></picture></a><a href="https://github.com/QwenLM"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-ai-zh-5-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-ai-zh-5-light.png" /><img alt="Qwen" src="./assets/sk-ai-zh-5-light.png" width="7%" /></picture></a><a href="https://github.com/MoonshotAI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-ai-zh-6-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-ai-zh-6-light.png" /><img alt="Kimi" src="./assets/sk-ai-zh-6-light.png" width="6%" /></picture></a><a href="https://github.com/ultralytics/ultralytics"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-ai-zh-7-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-ai-zh-7-light.png" /><img alt="YOLO" src="./assets/sk-ai-zh-7-light.png" width="7%" /></picture></a><a href="https://github.com/pytorch/pytorch"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-ai-zh-8-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-ai-zh-8-light.png" /><img alt="PyTorch" src="./assets/sk-ai-zh-8-light.png" width="8%" /></picture></a><a href="https://github.com/Comfy-Org/ComfyUI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-ai-zh-9-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-ai-zh-9-light.png" /><img alt="ComfyUI" src="./assets/sk-ai-zh-9-light.png" width="9%" /></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-ai-zh-10-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-ai-zh-10-light.png" /><img alt="" src="./assets/sk-ai-zh-10-light.png" width="8%" /></picture>
+<br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-dev-zh-0-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-dev-zh-0-light.png" /><img alt="开发与硬件" src="./assets/sk-dev-zh-0-light.png" width="22%" /></picture><a href="https://github.com/nodejs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-dev-zh-1-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-dev-zh-1-light.png" /><img alt="Node.js" src="./assets/sk-dev-zh-1-light.png" width="9%" /></picture></a><a href="https://github.com/wechat-miniprogram"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-dev-zh-2-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-dev-zh-2-light.png" /><img alt="微信小程序" src="./assets/sk-dev-zh-2-light.png" width="11%" /></picture></a><a href="https://github.com/Unity-Technologies"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-dev-zh-3-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-dev-zh-3-light.png" /><img alt="Unity" src="./assets/sk-dev-zh-3-light.png" width="8%" /></picture></a><a href="https://github.com/espressif"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-dev-zh-4-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-dev-zh-4-light.png" /><img alt="ESP32" src="./assets/sk-dev-zh-4-light.png" width="9%" /></picture></a><a href="https://github.com/raspberrypi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-dev-zh-5-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-dev-zh-5-light.png" /><img alt="树莓派" src="./assets/sk-dev-zh-5-light.png" width="9%" /></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-dev-zh-6-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-dev-zh-6-light.png" /><img alt="" src="./assets/sk-dev-zh-6-light.png" width="32%" /></picture>
+<br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-tools-zh-0-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-tools-zh-0-light.png" /><img alt="工具与环境" src="./assets/sk-tools-zh-0-light.png" width="22%" /></picture><a href="https://github.com/torvalds/linux"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-tools-zh-1-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-tools-zh-1-light.png" /><img alt="Linux" src="./assets/sk-tools-zh-1-light.png" width="6%" /></picture></a><a href="https://github.com/microsoft"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-tools-zh-2-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-tools-zh-2-light.png" /><img alt="Windows" src="./assets/sk-tools-zh-2-light.png" width="9%" /></picture></a><a href="https://github.com/git/git"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-tools-zh-3-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-tools-zh-3-light.png" /><img alt="Git" src="./assets/sk-tools-zh-3-light.png" width="6%" /></picture></a><a href="https://github.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-tools-zh-4-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-tools-zh-4-light.png" /><img alt="GitHub" src="./assets/sk-tools-zh-4-light.png" width="8%" /></picture></a><a href="https://github.com/tailscale/tailscale"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-tools-zh-5-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-tools-zh-5-light.png" /><img alt="Tailscale" src="./assets/sk-tools-zh-5-light.png" width="8%" /></picture></a><a href="https://www.adobe.com/products/photoshop.html"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-tools-zh-6-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-tools-zh-6-light.png" /><img alt="Photoshop" src="./assets/sk-tools-zh-6-light.png" width="10%" /></picture></a><a href="https://www.adobe.com/products/aftereffects.html"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-tools-zh-7-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-tools-zh-7-light.png" /><img alt="After Effects" src="./assets/sk-tools-zh-7-light.png" width="11%" /></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-tools-zh-8-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-tools-zh-8-light.png" /><img alt="" src="./assets/sk-tools-zh-8-light.png" width="20%" /></picture>
+<br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-cert-zh-0-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-cert-zh-0-light.png" /><img alt="证书与语言" src="./assets/sk-cert-zh-0-light.png" width="22%" /></picture><a href="https://uom.caac.gov.cn/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-cert-zh-1-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-cert-zh-1-light.png" /><img alt="CAAC 多旋翼无人机超视距操纵员执照" src="./assets/sk-cert-zh-1-light.png" width="28%" /></picture></a><a href="https://ielts.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-cert-zh-2-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-cert-zh-2-light.png" /><img alt="IELTS 6.0" src="./assets/sk-cert-zh-2-light.png" width="9%" /></picture></a><a href="https://cet.neea.edu.cn/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-cert-zh-3-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-cert-zh-3-light.png" /><img alt="英语四级 / 六级" src="./assets/sk-cert-zh-3-light.png" width="14%" /></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sk-cert-zh-4-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/sk-cert-zh-4-light.png" /><img alt="" src="./assets/sk-cert-zh-4-light.png" width="27%" /></picture>
 </div>
 
 ## 论文
@@ -84,18 +53,18 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/card-vol-asiangames-zh-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/card-vol-asiangames-zh-light.png" />
-    <img alt="杭州第 19 届亚运会 — 杰出志愿者" src="./assets/card-vol-asiangames-zh-light.png" width="100%" />
+    <img alt="杭州第 19 届亚运会网球中心信息技术志愿者" src="./assets/card-vol-asiangames-zh-light.png" width="100%" />
   </picture>
   <br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/card-vol-paragames-zh-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/card-vol-paragames-zh-light.png" />
-    <img alt="杭州第 4 届亚残运会 — 杰出志愿者" src="./assets/card-vol-paragames-zh-light.png" width="100%" />
+    <img alt="杭州第 4 届亚残运会网球中心信息技术志愿者" src="./assets/card-vol-paragames-zh-light.png" width="100%" />
   </picture>
   <br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/card-vol-softtennis-zh-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/card-vol-softtennis-zh-light.png" />
-    <img alt="2023 年全国软式网球锦标赛 — 优秀志愿者" src="./assets/card-vol-softtennis-zh-light.png" width="100%" />
+    <img alt="韵味杭州·中科国生杯 2023 年全国软式网球锦标赛志愿者" src="./assets/card-vol-softtennis-zh-light.png" width="100%" />
   </picture>
 </div>
